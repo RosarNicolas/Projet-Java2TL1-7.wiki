@@ -25,7 +25,7 @@ Ils possèdent également un identifiant qui correspond à leur type : <br>
 * - identifiant 4 : Crawler<br>
 
 <h3>Description des zombies</h3>
-Un **WALKER** peut marcher. Il a 1 point de vie ainsi qu'1 point d'action.<br>
-Un **RUNNER** peut courrir. Il a 1 point de vie et 2 points d'action.<br>
-Un FATTY est une zombie de corpulence importante qui ne peut pas courir. Il marche très lentement et à 2 points de vie ainsi qu'1 seul point d'action.<br>
-un CRAWLER rampe au sol. Il possède 1 point de vie ainsi qu'1 seul point d'action.<br>
+Un <b>WALKER</b> peut marcher. Il a 1 point de vie ainsi qu'1 point d'action.<br>
+Un <b>RUNNER</b> peut courrir. Il a 1 point de vie et 2 points d'action.<br>
+Un <b>FATTY</b> est une zombie de corpulence importante qui ne peut pas courir. Il marche très lentement et à 2 points de vie ainsi qu'1 seul point d'action.<br>
+un <b>CRAWLER</b> rampe au sol. Il possède 1 point de vie ainsi qu'1 seul point d'action.<br>
