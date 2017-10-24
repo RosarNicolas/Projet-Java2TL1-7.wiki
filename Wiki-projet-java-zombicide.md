@@ -20,10 +20,10 @@ Leurs points de vie est un nombre défini qui correspond au nombre de vies qu'il
 Leurs points d'action est également un nombre défini. Il peuvent soit infliger des dégâts ou se déplacer, en fonction du nombre de points d'action qu'ils ont.<br>
 Ils possèdent également un identifiant qui correspond à leur type : <br>
 <ul>
-<li>identifiant 1 : Walker</li>
-<li>identifiant 2 : Runner</li>
-<li>identifiant 3 : Fatty</li>
-<li>identifiant 4 : Crawler</li>
+<li>Identifiant 1 : Walker</li>
+<li>Identifiant 2 : Runner</li>
+<li>Identifiant 3 : Fatty</li>
+<li>Identifiant 4 : Crawler</li>
 </ul>
 <h3>Description des zombies</h3>
 Un <b>WALKER</b> peut marcher. Il a 1 point de vie ainsi qu'1 point d'action.<br>
