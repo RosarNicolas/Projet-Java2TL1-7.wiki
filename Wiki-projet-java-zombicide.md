@@ -17,12 +17,12 @@ Chaque personnages (peut-être différentes classes) est identifié par un numé
 <h2>Les Zombies...</h2>
 En ce qui concerne les zombies, ils ont des points de vie, des points d'actions, un identifiant et un nom.
 Leurs points de vie est un nombre défini qui correspond au nombre de vies qu'ils ont avant de mourrir
-Leurs points d'action est également un nombre défini. Il peuvent soit infliger des dégâts ou se déplacer, en fonction du nombre de points d'action qu'ils ont.
-Ils possèdent également un identifiant qui correspond à leur type : 
-        - identifiant 1 : Walker 
-        - identifiant 2 : Runner  
-        - identifiant 3 : Fatty
-        - identifiant 4 : Crawler
+Leurs points d'action est également un nombre défini. Il peuvent soit infliger des dégâts ou se déplacer, en fonction du nombre de points d'action qu'ils ont.<br>
+Ils possèdent également un identifiant qui correspond à leur type : <br>
+        - identifiant 1 : Walker <br>
+        - identifiant 2 : Runner  <br>
+        - identifiant 3 : Fatty<br>
+        - identifiant 4 : Crawler<br>
 
 <h3>Description des zombies</h3>
 Un _**WALKER**_ peut marcher. Il a 1 point de vie ainsi qu'1 point d'action.<br>
