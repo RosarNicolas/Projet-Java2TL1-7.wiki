@@ -1,4 +1,4 @@
-<h1>Projet Java : Zombicide</h1>
+**<h1>Projet Java : Zombicide</h1>**
 
 Notre application se base sur un jeu de plateau. Pouvant accepté plusieurs joueurs. Les joueurs jouent à tour de rôle (après que les joueurs aient passé leur tour,  le tour passe aux zombies (non joueurs)). Le jeu se déroule sur un plateau sur lequel les personnages se déplacent jusqu’à atteindre un objectif pour terminer le jeu. Les joueurs doivent atteindre ce but en survivant aux zombies se déplaçant.
 Pour atteindre ce but, les joueurs disposent de 3 actions (un point sur 3 par action) :
