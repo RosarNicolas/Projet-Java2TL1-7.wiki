@@ -6,6 +6,7 @@ Pour atteindre ce but, les joueurs disposent de 3 actions (un point sur 3 par ac
 -	Fouiller.
 -	Se déplacer.
 -	Attaquer
+
 Pour cette dernière action, les personnage peuvent se battre avec des armes possédants différents dégâts d’attaque (peut-être coup critique aussi) et chances de toucher l’ennemi ou de rater l’ennemi (echec critique). Chaque personnage peut avoir jusqu’à 2 armes (pas de durabilité) qu’il aura trouvé en fouillant où avec l’arme par défaut qu’il obtient au début du jeu. Plusieurs armes seront disponibles ( shotgun, pistolet, ak-47, carabine, poignard, hache, pied de biche, arc à flèche, MAC-10 …) chacune avec leurs caractéristiques propres.
 
 L’action fouiller permet donc de trouver des armes en fouillant certaines pièces. Selon un facteur chance, les personnages trouveront une arme ou non. Les personnages doivent trouver une carte magnétique en fouillant et se rendre à la sortie pour terminer le jeu. Tant que tous les joueurs ne sont pas mort (point de vie à 0), la partie continue.
