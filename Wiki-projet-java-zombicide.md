@@ -13,3 +13,19 @@ L’action fouiller permet donc de trouver des armes en fouillant certaines piè
 
 L’action attaquer sert aux personnage pour se défendre contre les zombies si ils en rencontrent. Ils peuvent se défendre avec les armes trouvées. Chaque arme possède des caractéristiques différentes (dégâts, coups critiques, échec critique, portée).
 Chaque personnages (peut-être différentes classes) est identifié par un numéro, caractérisé par sa vie, ses points d’action (pouvant augmenter), 2 emplacements d’arme et de chance (paramètre intervenant dans le système pour trouver des objets en « fouillant » (pas sûr de conserver chance).
+
+<h2>Les Zombies...</h2>
+En ce qui concerne les zombies, ils ont des points de vie, des points d'actions, un identifiant et un nom.
+Leurs points de vie est un nombre défini qui correspond au nombre de vies qu'ils ont avant de mourrir
+Leurs points d'action est également un nombre défini. Il peuvent soit infliger des dégâts ou se déplacer, en fonction du nombre de points d'action qu'ils ont.
+Ils possèdent également un identifiant qui correspond à leur type : 
+        - identifiant 1 : Walker 
+        - identifiant 2 : Runner  
+        - identifiant 3 : Fatty
+        - identifiant 4 : Crawler
+
+<h3>Description des zombies</h3>
+Un _**WALKER**_ peut marcher. Il a 1 point de vie ainsi qu'1 point d'action.
+Un _**RUNNER**_ peut courrir. Il a 1 point de vie et 2 points d'action.
+Un _**FATTY**_ est une zombie de corpulence importante qui ne peut pas courir. Il marche très lentement et à 2 points de vie ainsi qu'1 seul point d'action.
+un _**CRAWLER**_ rampe au sol. Il possède 1 point de vie ainsi qu'1 seul point d'action.
