@@ -19,13 +19,13 @@ En ce qui concerne les zombies, ils ont des points de vie, des points d'actions,
 Leurs points de vie est un nombre défini qui correspond au nombre de vies qu'ils ont avant de mourrir
 Leurs points d'action est également un nombre défini. Il peuvent soit infliger des dégâts ou se déplacer, en fonction du nombre de points d'action qu'ils ont.<br>
 Ils possèdent également un identifiant qui correspond à leur type : <br>
-        - identifiant 1 : Walker <br>
-        - identifiant 2 : Runner  <br>
-        - identifiant 3 : Fatty<br>
-        - identifiant 4 : Crawler<br>
+* - identifiant 1 : Walker <br>
+* - identifiant 2 : Runner  <br>
+* - identifiant 3 : Fatty<br>
+* - identifiant 4 : Crawler<br>
 
 <h3>Description des zombies</h3>
-Un _**WALKER**_ peut marcher. Il a 1 point de vie ainsi qu'1 point d'action.<br>
-Un _**RUNNER**_ peut courrir. Il a 1 point de vie et 2 points d'action.<br>
-Un _**FATTY**_ est une zombie de corpulence importante qui ne peut pas courir. Il marche très lentement et à 2 points de vie ainsi qu'1 seul point d'action.<br>
-un _**CRAWLER**_ rampe au sol. Il possède 1 point de vie ainsi qu'1 seul point d'action.<br>
+Un **WALKER** peut marcher. Il a 1 point de vie ainsi qu'1 point d'action.<br>
+Un **RUNNER** peut courrir. Il a 1 point de vie et 2 points d'action.<br>
+Un FATTY est une zombie de corpulence importante qui ne peut pas courir. Il marche très lentement et à 2 points de vie ainsi qu'1 seul point d'action.<br>
+un CRAWLER rampe au sol. Il possède 1 point de vie ainsi qu'1 seul point d'action.<br>
