@@ -8,16 +8,17 @@ Nicolas Rosar
 Notre application se base sur un jeu de plateau. Pouvant accepté plusieurs joueurs. Les joueurs jouent à tour de rôle (après que les joueurs aient passé leur tour,  le tour passe aux zombies (non joueurs)). Le jeu se déroule sur un plateau sur lequel les personnages se déplacent jusqu’à atteindre un objectif pour terminer le jeu. Les joueurs doivent atteindre ce but en survivant aux zombies se déplaçant.
 Pour atteindre ce but, les joueurs disposent de 3 actions (un point sur 3 par action) :
 (les points d’action peuvent augmenter selon les niveaux des personnages)
--	Fouiller.
--	Se déplacer.
--	Attaquer
+-	Fouiller;
+-	Se déplacer;
+-	Attaquer.
 
-Pour cette dernière action, les personnage peuvent se battre avec des armes possédants différents dégâts d’attaque (peut-être coup critique aussi) et chances de toucher l’ennemi ou de rater l’ennemi (echec critique). Chaque personnage peut avoir jusqu’à 2 armes (pas de durabilité) qu’il aura trouvé en fouillant où avec l’arme par défaut qu’il obtient au début du jeu. Plusieurs armes seront disponibles ( shotgun, pistolet, ak-47, carabine, poignard, hache, pied de biche, arc à flèche, MAC-10 …) chacune avec leurs caractéristiques propres.
+Pour cette dernière action, les personnage peuvent se battre avec des armes possédant différents dégâts d’attaque (peut-être coup critique aussi) et avoir des chances de toucher ou de rater l’ennemi (échec critique). Chaque personnage peut avoir jusqu’à 2 armes (pas de durabilité) qu’il aura trouvées en fouillant ou avec l’arme par défaut qu’il obtient au début du jeu. Plusieurs armes seront disponibles ( shotgun, pistolet, ak-47, carabine, poignard, hache, pied de biche, arc à flèche, MAC-10 …) chacune avec leurs caractéristiques propres.
 
-L’action fouiller permet donc de trouver des armes en fouillant certaines pièces. Selon un facteur chance, les personnages trouveront une arme ou non. Les personnages doivent trouver une carte magnétique en fouillant et se rendre à la sortie pour terminer le jeu. Tant que tous les joueurs ne sont pas mort (point de vie à 0), la partie continue.
+L’action <i>fouiller</i> permet donc de trouver des armes en fouillant certaines pièces. Selon un facteur chance, les personnages trouveront une arme ou non. Les personnages doivent trouver une carte magnétique en fouillant et se rendre à la sortie pour terminer le jeu. Tant que tous les joueurs ne sont pas mort (point de vie à 0), la partie continue.
 
-L’action attaquer sert aux personnage pour se défendre contre les zombies si ils en rencontrent. Ils peuvent se défendre avec les armes trouvées. Chaque arme possède des caractéristiques différentes (dégâts, coups critiques, échec critique, portée).
-Chaque personnages (peut-être différentes classes) est identifié par un numéro, caractérisé par sa vie, ses points d’action (pouvant augmenter), 2 emplacements d’arme et de chance (paramètre intervenant dans le système pour trouver des objets en « fouillant » (pas sûr de conserver chance).
+L’action <i>attaquer</i> sert aux personnage pour se défendre contre les zombies si ils en rencontrent. Ils peuvent se défendre avec les armes trouvées. Chaque arme possède des caractéristiques différentes (dégâts, coups critiques, échec critique, portée).
+
+Chaque personnages (peut-être différentes classes) est identifié par un numéro, caractérisé par sa vie, ses points d’action (pouvant augmenter), 2 emplacements d’armes et de chance (paramètre intervenant dans le système pour trouver des objets en « fouillant » (pas sûr de conserver chance).
 
 <h2>Les Zombies...</h2>
 En ce qui concerne les zombies, ils ont des points de vie, des points d'actions, un identifiant et un nom.
