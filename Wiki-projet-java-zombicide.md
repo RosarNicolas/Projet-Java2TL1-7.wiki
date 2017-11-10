@@ -1,4 +1,4 @@
-![](Téléchargements/uml.pdf)**<h1>Projet Java : Zombicide</h1>**
+**<h1>Projet Java : Zombicide</h1>**
 
 2TL1 :
 Jordan Vankeerberghen, 
