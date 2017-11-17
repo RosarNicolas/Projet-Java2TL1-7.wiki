@@ -6,4 +6,4 @@ Jordan
 Loïc
 Nicolas
 </p>
-**Pages de wiki se trouvent sur la droite ===>**
+### Pages de wiki se trouvent sur la droite ===>
