@@ -1,3 +1,5 @@
 Welcome to the Projet-Java2TL1 wiki!
 
-**Nos pages de wiki se trouvent sur la droite ===>**
+# **Numéro de groupe : 7**
+
+**Pages de wiki se trouvent sur la droite ===>**
