@@ -5,4 +5,4 @@ Welcome to the Projet-Java2TL1 wiki!
 <p>Jordan</p>
 <p>Loïc</p>
 <p>Nicolas</p>
-Pages de wiki se trouvent sur la droite ===>
+<p>Pages de wiki se trouvent sur la droite ===></p>
