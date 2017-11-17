@@ -4,5 +4,5 @@ Welcome to the Projet-Java2TL1 wiki!
 
 Jordan<br>
 Loïc<br>
-<p>Nicolas</p>
+Nicolas<br>
 <p>Pages de wiki se trouvent sur la droite ===></p>
