@@ -5,7 +5,7 @@ Pour atteindre ce but, les joueurs disposent de 6 actions  :
 -    Attaquer 🗡 
 -    Attendre
 -    Consulter vos informations
--    Jeter une arme ///a expliquer
+-    Jeter une arme
 
 
 L’action <i>fouiller</i> permet donc de trouver des armes en fouillant certaines pièces. Selon un facteur chance, les personnages trouveront une arme ou non. Tant que tous les joueurs ne sont pas morts (points de vie à 0), la partie continue. Cette action coûte un point d'action.
