@@ -1,4 +1,4 @@
-Notre application se base sur un jeu de plateau. Pouvant accepter plusieurs joueurs. Les joueurs jouent à tour de rôle (après que les joueurs aient passé leur tour,  le tour passe aux zombies (non joueurs)). Le jeu se déroule sur un plateau sur lequel les personnages se déplacent jusqu’à atteindre un objectif pour terminer le jeu. Les joueurs doivent atteindre ce but en survivant aux zombies se déplaçant.
+Notre application se base sur un jeu de plateau. Pouvant accepter plusieurs joueurs. Les joueurs jouent à tour de rôle (après que les joueurs aient passé leur tour,  le tour passe aux zombies (non joueurs)). Le jeu se déroule sur un plateau sur lequel les personnages se déplacent jusqu’à atteindre la sortie pour terminer le jeu, tout en survivant face aux zombies.
 Pour atteindre ce but, les joueurs disposent de 6 actions  :
 -    Fouiller 🔍
 -    Se déplacer 🐇  
