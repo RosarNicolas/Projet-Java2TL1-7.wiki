@@ -1,11 +1,17 @@
+## Console
+Pour pouvoir jouer en console, il suffit tout d’abord d'entrer votre pseudo. Ensuite, le jeu commence et devez dire ce que vous voulez faire parmi les 6 actions disponibles. 
+
+## GUI
+....
+
 ## Descriptif des actions
 6 actions sont à la disposition du survivant
--    Fouiller 🔍
--    Se déplacer 🐇  
--    Attaquer 🗡 
--    Attendre 🤔 
--    Consulter vos informations ℹ️ 
--    Jeter une arme 🔫 
+-    Fouiller 🔍 (Entrez 1)
+-    Attaquer 🗡 (Entrez 2)
+-    Se déplacer 🐇  (Entrez 3)
+-    Attendre 🤔 (Entrez 4)
+-    Consulter vos informations ℹ️  (Entrez 5)
+-    Jeter une arme 🔫 (Entrez 6)
 
 
 L’action <i>fouiller</i> permet de trouver des armes en fouillant certaines pièces. Selon un facteur chance, le survivant trouvera une arme ou non. Tant que tous le joueur n'est pas mort (points de vie à 0), la partie continue. Cette action coûte un point d'action 🗡 .
@@ -22,7 +28,7 @@ L'action <i>jeter une arme</i> permet au joueur de se débarrasser d'une seule a
 
 Chaque personnage est caractérisé pas un identifiant, ses points de vie, ses points d’action et sa position sur la carte. Il peut avoir jusqu'à 2 armes parmi une liste prédéfinie avec chacune leurs propres caractéristiques. 
 
-<h2>Le Zombie...</h2>
+## Le zombie...
 En ce qui concerne le zombie qui est de type <i>walker</i>, il a 1 point de vie, 1 point d'action, un identifiant et un nom.
 Il peut soit infliger des dégâts ou se déplacer.<br>
 Lorsque le zombie attaque un survivant il lui fait perdre 1 point de vie 💔 .
