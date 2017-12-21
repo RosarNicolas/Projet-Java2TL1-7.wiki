@@ -44,7 +44,7 @@ L’action <i>fouiller</i> permet de trouver des armes en fouillant certaines pi
 
 L’action <i>attaquer</i> sert au survivant d'attaquer les zombies qu'il rencontre avec les armes préalablement trouvées grâce à la méthode "fouille". Chaque arme possède des caractéristiques différentes (identifiant, dégâts, portée, nombre de frappes, chance de toucher, coups critiques, échec critique ainsi que son nom). Cette action coûte un point d'action 🗡 .
 
-L'action <i>se déplacer</i> va permettre au survivant de se déplacer sur la carte. Pour cela, le joueur doit dire à l'application dans quel sens il veut se déplacer. 4 directions sont autorisées : haut, bas, gauche et droite. Il se déplace dans une seule direction à la fois. Cette action coûte un point d'action 🗡 .
+L'action <i>se déplacer</i> va permettre au survivant de se déplacer sur la carte. Pour cela, le joueur doit dire à l'application dans quel sens il veut se déplacer. 4 directions sont autorisées : haut, bas, gauche et droite. Il se déplace dans une seule direction à la fois. Le joueur ne peut pas se deplacer sur une case trou, en dehors de la carte ou tant qu'il y a un zombie sur sa case. Cette action coûte un point d'action 🗡 .
 
 L'action <i>attendre</i> permet au joueur d'attendre pendant un tour en perdant un point d'action 🗡 . 
 
