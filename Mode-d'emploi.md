@@ -1,6 +1,7 @@
 ## Installation du jeu
 Vous devez créer un  projet contenant les répértoires habituels ainsi qu'un répertoire "res" qui contiendra toutes les images utilisées par l'interface graphique.
 Le répertoire "src" contiendra un répertoire "main" qui sera le package de tous les fichiers de notre projet.
+Ensuite il faut lancer en premier la méthode main() de la classe Serveur puis lancer la méthode main() de la classe JeuMVC
 ## Console
 Pour pouvoir jouer en console, il suffit tout d’abord d'entrer votre pseudo. Ensuite, le jeu commence et devez dire ce que vous voulez faire parmi les 6 actions disponibles. Vous devrez parfois entrer des informations complémentaires comme par exemple lors de l'attaque vous devrez choisir une arme ainsi qu'un endroit à attaquer sous une forme bien précise (23 pour attaquer sur la case de coordonnées (2;3)).
 
