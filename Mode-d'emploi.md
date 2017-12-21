@@ -8,11 +8,12 @@ Vous disposez de 4 boutons pour effectuer les actions principales :
 - Déplacer (bouton 3)
 - Attendre (bouton 4)
 
-En-dessous de ces boutons principaux, se trouvent les boutons de directions pour les déplacements.
+Si vous souhaitez attaquer un zombie, vous devez sélectionner une arme après avoir cliquer sur le bouton attaquer. Vous devez ensuite introduire les coordonnées de l'endroit où vous souhaitez attaquer. Les positions fonctionnent selon l'axe des abscisses et des ordonnées. Faites bien attention de séparer vos chiffres par un espace! 
 
-Vous recevrez des informations sur le déroulement de la partie dans la fenêtre inférieur ( objets trouvés, zombie tué, arme jetée ...).
+En-dessous de ces boutons principaux, se trouvent les quatres boutons de directions pour les déplacements.
 
-La fenêtre de chat communique avec un serveur est vous renvoie des informations en fonctions des messages envoyés.
+Dans la fenêtre inférieure, Vous recevrez des informations sur le déroulement de la partie ( objets trouvés, zombies tué, arme jetée ...).
+La fenêtre inférieure à celle-ci est une fenêtre de chat communiquant avec un serveur qui vous renvoie des informations en fonctions des messages envoyés.
 
 La fenêtre de droite représente la carte sur laquelle votre personnage se déplace. Celle-ci évoluera en fonction des déplacements de votre personnage et des zombies.
 Les cases représentant des trous sont des zones non praticable par le personnage ainsi que les zombies.
@@ -22,7 +23,7 @@ La dernière fenêtre fournit plusieurs informations :
 - Vos points d'action 🗡
 - Vos armes 🔫
 
-( Il est possible que par malchance, vous trouviez un objet ne vous permettant pas d'infliger des dégâts aux zombies).
+Il est possible que par malchance, vous trouviez un objet ne vous permettant pas d'infliger des dégâts aux zombies. Il vous est donc possible de jeter ces objets pour faire de la place dans votre inventaire. Pour cela, cliquer sur l'objet en question et ensuite, cliquer sur le bouton jeter.
 
 ## Descriptif des actions
 6 actions sont à la disposition du survivant
