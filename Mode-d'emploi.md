@@ -1,5 +1,5 @@
 ## Console
-Pour pouvoir jouer en console, il suffit tout d’abord d'entrer votre pseudo. Ensuite, le jeu commence et devez dire ce que vous voulez faire parmi les 6 actions disponibles. 
+Pour pouvoir jouer en console, il suffit tout d’abord d'entrer votre pseudo. Ensuite, le jeu commence et devez dire ce que vous voulez faire parmi les 6 actions disponibles. Vous devrez parfois entrer des informations complémentaires comme par exemple lors de l'attaque vous devrez choisir une arme ainsi qu'un endroit à attaquer sous une forme bien précise (23 pour attaquer sur la case de coordonnées (2;3)).
 
 ## GUI
 Vous disposez de 4 boutons pour effectuer les actions principales : 
