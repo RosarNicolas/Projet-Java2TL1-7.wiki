@@ -7,7 +7,7 @@
 Le produit, une fois terminé, sera un jeu de plateau nommé "Zombicide".
 
 ## Règles du jeu
-Le jeu est composé de ✌️ types de joueurs : les zombies et les survivants. Le joueurs est un survivant qui joue contre les zombies. Le but du jeu est d'arriver à la sortie du plateau sans se faire tuer par les zombies. 
+Le jeu est composé de ✌️ types de joueurs : les zombies et les survivants. Le joueur est un survivant qui joue contre les zombies. Le but du jeu est d'arriver à la sortie du plateau sans se faire tuer par les zombies. 
 
 Lorsque le joueur arrive à la sortie il gagne la partie et le jeu est terminé.
 
