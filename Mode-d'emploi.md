@@ -25,6 +25,8 @@ La dernière fenêtre fournit plusieurs informations :
 
 Il est possible que par malchance, vous trouviez un objet ne vous permettant pas d'infliger des dégâts aux zombies. Il vous est donc possible de jeter ces objets pour faire de la place dans votre inventaire. Pour cela, cliquer sur l'objet en question et ensuite, cliquer sur le bouton jeter.
 
+Vous pouvez aussi attendre. Cette action consomme un point d'action.
+
 ## Descriptif des actions
 6 actions sont à la disposition du survivant
 -    Fouiller 🔍 (Entrez 1)
