@@ -27,6 +27,8 @@ Il est possible que par malchance, vous trouviez un objet ne vous permettant pas
 
 Vous pouvez aussi attendre. Cette action consomme un point d'action.
 
+Pour disposer des images dans le jeu, il faut créer un dossier "res" au même niveau que le fichier "source" et mettre toutes les images dans ce dossier.
+
 ## Descriptif des actions
 6 actions sont à la disposition du survivant
 -    Fouiller 🔍 (Entrez 1)
